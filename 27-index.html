@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>أحمد وفوزي | متجر الملابس والإكسسوارات</title>
+<meta name="description" content="متجر أحمد وفوزي — ملابس وإكسسوارات مختارة من أشهر المتاجر: نمشي، نون، أمازون، شي إن، علي إكسبريس وستايلي.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header" id="top">
+  <div class="container header-inner">
+    <a class="brand" href="#top">
+      <span class="brand-mark">أ&amp;ف</span>
+      <span class="brand-text">أحمد <span class="amp">و</span> فوزي</span>
+    </a>
+    <nav class="main-nav" id="mainNav">
+      <a href="#men">رجالي</a>
+      <a href="#women">نسائي</a>
+      <a href="#accessories">إكسسوارات</a>
+      <a href="#stores">المتاجر</a>
+    </nav>
+    <button class="cart-btn" id="cartBtn" aria-label="سلة التسوق">
+      🛍️ <span class="cart-count" id="cartCount">0</span>
+    </button>
+    <button class="nav-toggle" id="navToggle" aria-label="القائمة">☰</button>
+  </div>
+</header>
+
+<div class="preview-banner">نسخة معاينة مؤقتة — الأسعار والطلبات للعرض فقط</div>
+
+<section class="hero">
+  <div class="hero-overlay"></div>
+  <div class="container hero-content">
+    <h1>أناقة مختارة من أشهر المتاجر، في مكان واحد</h1>
+    <p>ملابس وإكسسوارات رجالية ونسائية من نمشي، نون، أمازون، شي إن، علي إكسبريس وستايلي — نختار، نُسعّر، ونوصل لك الأفضل.</p>
+    <a class="btn btn-gold" href="#featured">تسوّق الآن</a>
+  </div>
+</section>
+
+<section class="stores-strip" id="stores">
+  <div class="container">
+    <span class="stores-label">منتجات من:</span>
+    <ul class="stores-list">
+      <li>نمشي</li><li>نون</li><li>أمازون</li><li>شي إن</li><li>علي إكسبريس</li><li>ستايلي</li>
+    </ul>
+  </div>
+</section>
+
+<main class="container" id="featured">
+  <div class="section-head">
+    <h2>المنتجات المميزة</h2>
+    <div class="filters" id="filters">
+      <button class="chip active" data-filter="all">الكل</button>
+      <button class="chip" data-filter="men">رجالي</button>
+      <button class="chip" data-filter="women">نسائي</button>
+      <button class="chip" data-filter="accessories">إكسسوارات</button>
+    </div>
+  </div>
+  <div class="product-grid" id="productGrid"></div>
+</main>
+
+<section class="why-us">
+  <div class="container why-grid">
+    <div class="why-card"><div class="why-icon">🚚</div><h3>شحن لكل السعودية</h3><p>نجهّز طلبك من المتجر الأصلي ونوصله لباب بيتك.</p></div>
+    <div class="why-card"><div class="why-icon">🏷️</div><h3>أسعار واضحة</h3><p>السعر المعروض نهائي — يشمل المنتج وهامش الخدمة.</p></div>
+    <div class="why-card"><div class="why-icon">✨</div><h3>اختيارات منتقاة</h3><p>قطع مختارة بعناية من متاجر موثوقة ومعروفة.</p></div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div>
+      <div class="brand footer-brand"><span class="brand-mark">أ&amp;ف</span> <span class="brand-text">أحمد <span class="amp">و</span> فوزي</span></div>
+      <p>متجر ملابس وإكسسوارات متعدد الماركات — نسخة معاينة مؤقتة.</p>
+    </div>
+    <div class="footer-links">
+      <a href="#men">رجالي</a>
+      <a href="#women">نسائي</a>
+      <a href="#accessories">إكسسوارات</a>
+    </div>
+  </div>
+  <div class="container copyright">© 2026 متجر أحمد وفوزي — جميع الحقوق محفوظة</div>
+</footer>
+
+<aside class="cart-drawer" id="cartDrawer" aria-hidden="true">
+  <div class="cart-header">
+    <h3>سلة التسوق</h3>
+    <button class="cart-close" id="cartClose" aria-label="إغلاق">✕</button>
+  </div>
+  <div class="cart-items" id="cartItems"></div>
+  <div class="cart-footer">
+    <div class="cart-total"><span>الإجمالي</span><strong id="cartTotal">0 ر.س</strong></div>
+    <button class="btn btn-gold btn-block" id="checkoutBtn">إتمام الطلب</button>
+    <p class="cart-note">نسخة معاينة: الطلب غير مفعّل حاليًا.</p>
+  </div>
+</aside>
+<div class="drawer-backdrop" id="drawerBackdrop"></div>
+
+<div class="toast" id="toast"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
